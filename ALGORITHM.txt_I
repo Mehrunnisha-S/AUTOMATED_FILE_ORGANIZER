@@ -1,0 +1,45 @@
+ALGORITHM…
+
+STEP  1: Start
+
+STEP  2: Import os and shutil modules.
+
+STEP  3: Read the folder path from the user.
+
+STEP  4: Check whether the folder exists.
+
+STEP  5: If folder does not exist,
+                Display "Invalid Folder"
+                Stop.
+
+STEP  6: Read all files from the folder.
+
+STEP  7:   For every file find “FILE EXTENSION”...
+
+STEP  8: Decide category
+
+→Images
+
+→Documents
+
+→Music
+
+→Videos
+
+→Python Files
+
+→Others
+
+STEP  9: Create category folder if not   
+                present.
+
+STEP  10: Move file into the category 
+                 folder.
+
+STEP    11: Repeat until all files are
+                    organized.
+
+STEP     12: Display "FILES ORGANIZED 
+                     SUCCESSFULLY"
+
+STEP     13: Stop…
