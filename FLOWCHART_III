@@ -15,6 +15,8 @@ FLOWCHART…
     No ──┴──► Invalid Folder
                  │
                 STOP
+                 |
+         --------
          │
         Yes
          │
