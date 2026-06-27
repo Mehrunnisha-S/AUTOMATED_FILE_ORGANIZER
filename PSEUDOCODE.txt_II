@@ -1,0 +1,62 @@
+           PSEUDOCODE…
+
+
+STEP 1:  START
+
+STEP 2:  To import library
+             → Import os
+             → Import shutil
+
+STEP 3: Read Folder Path from the user
+
+STEP 4: Check whether the folder exist
+
+ STEP 5: IF Folder does not exist ,THEN
+
+              Display "Invalid Folder" and
+
+              STOP
+
+STEP 6: Read all files from the folder
+
+STEP 7: FOR each file in the folder
+
+          STEP 7.1:Find the file Extension
+
+          STEP 7.2: IF extension is jpg, png,
+              jpeg THEN folder as image.   
+              (Folder = image)
+
+
+         STEP 7.3: ELSE IF extension is pdf,
+                docx, txt THEN folder as     
+                 documents
+           ( Folder = Documents)
+
+         STEP 7.4:ELSE IF extension is mp3 
+                   THEN folder as music
+                (Folder = Music)
+
+         STEP 7.5:ELSE IF extension is mp4
+                    THEN folder as videos
+                    (Folder = Videos)
+
+          STEP 7.6:ELSE IF extension is py
+                    THEN folder as python files
+                    (Folder = Python Files)
+ 
+          STEP 7.7:ELSE
+                    Otherwise are folder as others
+                    (Folder = Others)
+
+          STEP 7.8:Create the Folder if it is   
+                           does not exists
+
+          STEP 7.9:Move File to the selected    
+                           folder
+STEP 8 : Repeat the step 7 until all the files are processed
+
+
+STEP 9: Display "FILES ORGANIZED SUCCESSFULLY"
+
+STEP 10: STOP
