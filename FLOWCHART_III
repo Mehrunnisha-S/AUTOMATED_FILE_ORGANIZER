@@ -1,0 +1,49 @@
+FLOWCHART…
+
+
+               START
+                 │
+                 ▼
+      Import os and shutil
+                 │
+                 ▼
+      Read Folder Path
+                 │
+                 ▼
+     Folder Exists?
+         │
+    No ──┴──► Invalid Folder
+                 │
+                STOP
+         │
+        Yes
+         │
+         ▼
+ Read Files in Folder
+         │
+         ▼
+ For Each File
+         │
+         ▼
+ Find Extension
+         │
+         ▼
+ Select Category
+         │
+         ▼
+ Create Folder
+(if not exists)
+         │
+         ▼
+ Move File
+         │
+         ▼
+ More Files?
+      │
+ Yes ─┘
+      │
+      ▼
+ Display Success
+      │
+      ▼
+     STOP
